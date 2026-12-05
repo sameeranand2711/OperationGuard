@@ -4,3 +4,4 @@ TestResults/
 *.trx
 coverage.*
 artifacts/
+agents/
